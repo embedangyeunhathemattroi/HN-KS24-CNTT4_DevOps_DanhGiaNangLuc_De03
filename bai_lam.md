@@ -7,8 +7,8 @@ Repository:https://github.com/embedangyeunhathemattroi/HN-KS24-CNTT4_DevOps_Danh
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
 
-- [ ] 4.1.1 Git  - [ ] 4.1.2 Nginx  - [ ] 4.1.3 PostgreSQL
-- [ ] 4.2.1 Dockerfile  - [ ] 4.2.2 docker-compose  - [ ] 4.2.3 CI
+- [X] 4.1.1 Git  - [X] 4.1.2 Nginx  - [x] 4.1.3 PostgreSQL
+- [X] 4.2.1 Dockerfile  - [X] 4.2.2 docker-compose  - [X] 4.2.3 CI
 
 Các ô pha 1 chưa được xác nhận vì chưa có bằng chứng push trước mốc 1. Phần hoàn thiện với AI được ghi ở pha 2.
 
