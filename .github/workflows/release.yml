@@ -4,10 +4,15 @@ on:
   push:
     tags:
       - 'deploy-*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  packages: write
 
 jobs:
   image:
-    runs-on: ubuntu-lastest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
@@ -17,6 +22,7 @@ jobs:
           java-version: '17'
 
       - name: Test
+        working-directory: app
         run: ./gradlew test
 
       - name: Login GHCR
@@ -30,6 +36,6 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           context: ./app
-          file: Dockerfile
+          file: ./app/Dockerfile
           push: true
           tags: ghcr.io/${{ github.repository_owner }}/shoplite-api:${{ github.ref_name }}

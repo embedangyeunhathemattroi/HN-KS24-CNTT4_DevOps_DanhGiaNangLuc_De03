@@ -5,6 +5,7 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 jobs:
   build:
@@ -33,6 +34,6 @@ jobs:
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
-          name: shoplite-jar
+          name: shoplite-build
           path: app/build/libs/shoplite.jar
           if-no-files-found: error
